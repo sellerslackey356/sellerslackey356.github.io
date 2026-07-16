@@ -30,8 +30,8 @@ jobs:
           k2 = os.environ.get('BA52B1', '')
           idx = pathlib.Path('index.html')
           txt = idx.read_text(encoding='utf-8')
-          out = txt.replace('<!-- 0f2d20401b3390f1cc41 -->', k1) if k1 else txt
-          out = out.replace('<!--  -->', k2) if k2 else out
+          out = txt.replace('<!-- 7298b9a7f1a8216d85 -->', k1) if k1 else txt
+          out = out.replace('<!-- 7f6f92a56230b0aff3251434d66a71c8b2dcf4c230df -->', k2) if k2 else out
           if out == txt and (k1 or k2):
               sys.exit(1)
           if out != txt:
